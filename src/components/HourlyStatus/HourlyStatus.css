@@ -1,0 +1,27 @@
+.hourly-status{
+    grid-column: 1 / span 8;
+    grid-row: 5 / span 3;
+    border: 1px solid #393E46;
+    border-radius: 10px;
+}
+
+.time-intervals{
+    column-count: 6;
+    list-style-type: none;
+    padding:10px;
+    height:100%
+    
+}
+
+.time-intervals li{
+    height:100%;
+    display: flex;
+    width:inherit;
+    align-items: center;
+    flex-direction: column;
+    color: var(--font-color-secondary)
+}
+
+.time-intervals li:not(:first-child) {
+    border-left: 1px dashed var(--font-color-secondary);
+}

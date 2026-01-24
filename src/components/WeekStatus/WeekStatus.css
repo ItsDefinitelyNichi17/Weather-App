@@ -1,0 +1,31 @@
+.week-status{
+  border: 1px solid var(--border-color-primary);
+  grid-column: 9 / span 5;
+  grid-row: 1/ span 12;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  padding: 10px;
+  gap:10px
+}
+
+.days-week{
+  border: 1px solid var(--border-color-secondary
+  );
+  border-radius: 10px;
+  flex: 1;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.days-week h2{
+  color: var(--font-color-primary)
+}
+
+.title-weekly{
+  text-align: center;
+  color: var(--font-color-primary)
+}
+
