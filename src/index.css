@@ -28,3 +28,56 @@ body{
 }
 
 
+@media screen and (max-width: 920px){
+  .weather-container{
+    padding:5px;
+  }
+  .weather-container .week-status{
+    grid-column: 1 / span 12;
+    grid-row: 13/ span 10;
+  }
+
+  .weather-container .today-temp, 
+  .weather-container .hourly-status,
+  .weather-container .current-temp,
+  .weather-container .other-data
+  {
+      grid-column: 1 / span 12;
+  }
+
+  .weather-container .today-temp h1{
+  font-weight: 500;
+  font-size: 50px;
+  }
+
+  .weather-container .hourly-status .time-intervals li h1{
+      font-size: 15px;
+      text-align: center;
+  }
+  .weather-container .hourly-status .time-intervals li p{
+      font-size: 15px;
+  }
+
+  .weather-container .other-data h1{
+    font-size: 20px;
+  } 
+  .weather-container .other-data h2{
+    font-size: 18px;
+  }
+  .week-status .days-week h1{
+    font-size: 20px 
+  }
+  .week-status .days-week p{
+    font-size: 15px 
+  }
+}
+
+@media screen and (max-width: 410px){
+  .weather-container .hourly-status .time-intervals li h1{
+      font-size: 10px;
+      text-align: center;
+  }
+  .weather-container .hourly-status .time-intervals li p{
+      font-size: 10px;
+  }
+}
