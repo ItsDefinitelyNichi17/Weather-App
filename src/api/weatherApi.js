@@ -4,8 +4,8 @@ export const weatherAPI = async (lon, lat)=>{
     const params = {
         latitude : lat,
         longitude : lon,
-        current : ["temperature_2m", "wind_speed_2m", "rain"],
-        hourly : ["temperature_2m", "rain", "wind_speed_180m", "wind_direction_120m", "temperature_180m"],
+        current : ["temperature_2m", "wind_speed_120m", "rain", "wind_direction_120m"],
+        hourly : ["temperature_2m", "rain", "wind_speed_180m","wind_direction_120m", "precipitation_probability"],
         past_day : 7,
         forecast_day : 1
     }

@@ -3,5 +3,35 @@
     grid-row: 8 / span 5;
     border-radius: 10px;
     border: 1px solid var(--border-color-secondary);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
 
+.other-data .wind-speed{
+    flex: 1;
+    text-align: center;
+}
+.other-data .wind-direction{
+    flex: 1;
+    text-align: center;
+    border-bottom: 2px dashed var(--border-color-secondary);
+    border-top: 2px dashed var(--border-color-secondary);
+}
+
+.other-data .rain{
+    flex: 1;
+    text-align: center;
+}
+
+.other-data h1{
+    color: var(--font-color-secondary);
+    font-weight: 200;
+    font-size: 25px;
+}
+
+.other-data h2{
+    color: var(--font-color-primary);
+    font-weight: 400;
+    font-size: 20px;
 }

@@ -10,22 +10,43 @@
   gap:10px
 }
 
-.days-week{
-  border: 1px solid var(--border-color-secondary
-  );
-  border-radius: 10px;
-  flex: 1;
-  display:flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.days-week h2{
-  color: var(--font-color-primary)
-}
-
 .title-weekly{
   text-align: center;
   color: var(--font-color-primary)
 }
+
+.days-week{
+  border: 1px solid var(--border-color-secondary);
+  border-radius: 10px;
+  flex: 1;
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px
+  
+}
+
+.days-week div{
+  color: var(--font-color-secondary);
+  display: flex;
+  flex : 1;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.days-week div h3{
+  font-weight: 400;
+}
+
+.days-week h1{
+  text-align: center;
+  border-right: 2px dashed var(--border-color-secondary);
+  flex : 1;
+  color : var(--font-color-primary);
+  font-weight: 300;
+}
+
+
 

@@ -18,10 +18,20 @@
     display: flex;
     width:inherit;
     align-items: center;
+    justify-content: center;
     flex-direction: column;
-    color: var(--font-color-secondary)
+    color: var(--font-color-secondary);
 }
 
 .time-intervals li:not(:first-child) {
     border-left: 1px dashed var(--font-color-secondary);
+}
+
+.time-intervals li h1{
+    flex:1;
+    display: flex;
+    align-items: center;
+    font-weight: 200;
+    font-size: 25px;
+    
 }

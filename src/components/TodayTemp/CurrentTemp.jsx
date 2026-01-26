@@ -15,7 +15,7 @@ function TodayTemp(){
         city.current =  weatherData.addressData.features[0].properties.city
         temp.current = weatherData.weatherData.current.temperature_2m 
     }
-    console.log(weatherData)
+
     return(
         <div className = "today-temp">
             <h3>{city.current}, {country.current}</h3>

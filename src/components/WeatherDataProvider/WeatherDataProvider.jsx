@@ -4,6 +4,7 @@ import {weatherAPI, locationAPI, reverseGeolocAPI} from '../../api/weatherApi'
 export const WeatherData = createContext()
 
 function WeatherDataProvider({children}){
+    const IntervalID = useRef()
     const coordinates = useRef(null)
     const [weatLoc, setWeatLoc]= useState({
         addressData: null,
