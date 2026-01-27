@@ -7,7 +7,6 @@
     justify-content: center;
     flex-direction: column;
 }
-
 .other-data .wind-speed{
     flex: 1;
     text-align: center;

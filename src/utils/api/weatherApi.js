@@ -1,6 +1,5 @@
 export const weatherAPI = async (lon, lat)=>{
-    const URL = "https://api.open-meteo.com/v1/forecast"
-
+    const URL = import.meta.env.VITE_WEATHER_API
     const params = {
         latitude : lat,
         longitude : lon,
@@ -9,10 +8,10 @@ export const weatherAPI = async (lon, lat)=>{
         past_day : 7,
         forecast_day : 1
     }
-
     try{
         const paramQuery = new URLSearchParams(params).toString()
         const fetchURL = await fetch(`${URL}?${paramQuery}`)
+        console.log("apiisfine")
         if(!fetchURL.ok){
             throw new Error("Can't fetch data")
         }
@@ -39,7 +38,8 @@ export const locationAPI = async () =>{
 }
 
 export const reverseGeolocAPI = async (lon, lat)=>{
-    const URL = `https://api.geoapify.com/v1/geocode/reverse?lat=${lat}&lon=${lon}&apiKey=bd39fa4265c34dab85dffd79bb3e355a`
+    const APIKEY = import.meta.env.VITE_GEOPIFY_API
+    const URL = `https://api.geoapify.com/v1/geocode/reverse?lat=${lat}&lon=${lon}&apiKey=${APIKEY}`
     try{
         const fetchURL = await fetch(URL)
         if(!fetchURL.ok){
